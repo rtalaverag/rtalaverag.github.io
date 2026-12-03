@@ -150,15 +150,18 @@
       }
     });
 
+    // Se captura el clic en el contenedor y se detiene su propagación para que el
+    // manejador de main.min.js (toggleTheme) no lo vuelva a invertir (doble cambio).
     if (themeToggle) {
-      themeToggle.addEventListener("click", function (e) {
+      nav.addEventListener("click", function (e) {
+        if (!e.target.closest("#theme-toggle")) return;
         e.preventDefault();
+        e.stopPropagation();
         const html = document.documentElement;
         const current = html.getAttribute("data-theme") === "dark" ? "dark" : "light";
-        const next = current === "dark" ? "light" : "dark";
-        localStorage.setItem("theme", next);
+        localStorage.setItem("theme", current === "dark" ? "light" : "dark");
         applyStoredTheme();
-      });
+      }, true);
     }
 
     applyStoredTheme();
