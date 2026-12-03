@@ -54,10 +54,9 @@
 
 // Líneas de investigación: etiquetas, filtro y cifras de portada
 .line-transit { --line: #2f6fb3; }
-.line-walk { --line: #c0661c; }
-.line-micro { --line: #2e8b57; }
-.line-data { --line: #8a4fb5; }
-.line-territory { --line: #8a7420; }
+.line-active { --line: #c0661c; }
+.line-space { --line: #2e8b57; }
+.line-environment { --line: #8a7420; }
 .line-tag { display: inline-block; font-size: .65em; line-height: 1.6; padding: 0 .6em; border: 1px solid var(--line); border-left-width: 4px; border-radius: 3px; }
 .line-filter { display: flex; flex-wrap: wrap; gap: .4em; margin: 1em 0;
   button { font-size: .75em; padding: .3em .8em; cursor: pointer; background: transparent; color: inherit; border: 2px solid var(--line, #888); border-radius: 2em; }

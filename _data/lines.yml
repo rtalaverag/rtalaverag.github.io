@@ -1,5 +1,4 @@
 - {id: transit, es: "Transporte público y accesibilidad", en: "Public transport and accessibility"}
-- {id: walk, es: "Movilidad peatonal y diseño urbano", en: "Pedestrian mobility and urban design"}
-- {id: micro, es: "Micromovilidad", en: "Micromobility"}
-- {id: data, es: "Parques y telefonía móvil", en: "Parks and mobile phone data"}
-- {id: territory, es: "Territorio y planificación", en: "Territory and planning"}
+- {id: active, es: "Movilidad activa", en: "Active mobility"}
+- {id: space, es: "Espacio público", en: "Public space"}
+- {id: environment, es: "Planificación ambiental", en: "Environmental planning"}

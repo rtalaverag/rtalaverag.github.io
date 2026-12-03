@@ -6,5 +6,5 @@ permalink: /talks-description/2009-06-CityFutures
 venue: "Madrid"
 date: 2009-06-04
 location: "Madrid, Spain"
-lines: ["transit", "territory"]
+lines: ["transit", "environment"]
 ---

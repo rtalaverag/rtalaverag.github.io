@@ -6,7 +6,7 @@
   funder_es: "Universidad Nacional del Litoral (CAI+D)"
   funder_en: "Universidad Nacional del Litoral, Argentina (CAI+D)"
   pi: "Andrea Bosisio"
-  lines: ["transit", "data"]
+  lines: ["transit"]
 - group: "research"
   start: 2024
   end: 2027
@@ -15,7 +15,7 @@
   funder_en: "Spanish Ministry of Science and Innovation"
   pi: "Juan Carlos García Palomares, Gustavo Romanillos Arroyo"
   role: "team"
-  lines: ["data"]
+  lines: ["space"]
 - group: "research"
   start: 2023
   end: 2023
@@ -24,7 +24,7 @@
   funder_en: "Regional Government of Madrid"
   pi: "Juan Carlos García Palomares"
   role: "team"
-  lines: ["territory"]
+  lines: ["environment"]
 - group: "research"
   start: 2022
   end: 2025
@@ -33,7 +33,7 @@
   funder_en: "Spanish Ministry of Science and Innovation"
   pi: "Javier Gutiérrez Puebla, Borja Moya Gómez"
   role: "team"
-  lines: ["data"]
+  lines: ["transit"]
 - group: "research"
   start: 2022
   end: 2025
@@ -41,7 +41,7 @@
   funder_es: "Universidad Nacional del Litoral (CAI+D)"
   funder_en: "Universidad Nacional del Litoral, Argentina (CAI+D)"
   pi: "Andrea Bosisio"
-  lines: ["transit", "data"]
+  lines: ["transit"]
 - group: "research"
   start: 2020
   end: 2023
@@ -50,7 +50,7 @@
   funder_en: "Spanish Ministry of Science and Innovation"
   pi: "Juan Carlos García Palomares"
   role: "team"
-  lines: ["data", "transit"]
+  lines: ["transit"]
 - group: "research"
   start: 2016
   end: 2019
@@ -59,7 +59,7 @@
   funder_en: "Regional Government of Madrid"
   pi: "Javier Gutiérrez Puebla"
   role: "team"
-  lines: ["data"]
+  lines: []
 - group: "research"
   start: 2014
   end: 2018
@@ -68,7 +68,7 @@
   funder_en: "Regional Government of Andalusia"
   pi: "Luis Miguel Valenzuela Montes"
   role: "member"
-  lines: ["territory"]
+  lines: ["environment"]
 - group: "research"
   start: 2011
   end: 2012
@@ -77,7 +77,7 @@
   funder_en: "Fundación Centro de Estudios Andaluces, Junta de Andalucía"
   pi: "Luis Miguel Valenzuela Montes"
   role: "member"
-  lines: ["territory"]
+  lines: ["environment"]
 - group: "research"
   start: 2010
   end: 2014
@@ -95,7 +95,7 @@
   funder_en: "University of Granada"
   pi: "Luis Miguel Valenzuela Montes"
   role: "member"
-  lines: ["transit", "territory"]
+  lines: ["transit", "environment"]
 - group: "research"
   start: 2009
   end: 2010
@@ -104,7 +104,7 @@
   funder_en: "University of Granada"
   pi: "Luis Miguel Valenzuela Montes"
   role: "member"
-  lines: ["territory"]
+  lines: ["environment"]
 - group: "research"
   start: 2008
   end: 2009
@@ -113,7 +113,7 @@
   funder_en: "Fundación Centro de Estudios Andaluces, Junta de Andalucía"
   pi: "Luis Miguel Valenzuela Montes"
   role: "member"
-  lines: ["transit", "territory"]
+  lines: ["transit", "environment"]
 - group: "contracts"
   start: 2025
   end: 2025
@@ -140,7 +140,7 @@
   funder_en: "University of Granada Business Foundation"
   pi: "Luis Miguel Valenzuela Montes"
   role: "grant"
-  lines: ["territory"]
+  lines: ["environment"]
 - group: "contracts"
   start: 2009
   end: 2009
@@ -149,7 +149,7 @@
   funder_en: "Asistencias técnicas CLAVE"
   pi: "Alberto Matarán Ruiz"
   role: "grant"
-  lines: ["territory"]
+  lines: ["environment"]
 - group: "teaching"
   start: 2024
   end: 2025
