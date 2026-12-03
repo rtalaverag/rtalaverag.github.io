@@ -1,5 +1,5 @@
 {% assign es = false %}{% if page.locale contains "es" %}{% assign es = true %}{% endif %}
-{% assign groups = "research,contracts,teaching" | split: "," %}
+{% assign groups = include.groups | default: "research,contracts" | split: "," %}
 {% for g in groups %}
 <h2>{% case g %}{% when "research" %}{% if es %}Proyectos de investigación competitivos{% else %}Competitive research projects{% endif %}{% when "contracts" %}{% if es %}Contratos y convenios{% else %}Research contracts and agreements{% endif %}{% else %}{% if es %}Innovación docente{% else %}Teaching innovation{% endif %}{% endcase %}</h2>
 {% assign items = site.data.projects | where: "group", g %}
