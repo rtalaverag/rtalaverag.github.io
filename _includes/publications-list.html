@@ -1,0 +1,14 @@
+{% assign es = false %}{% if page.locale contains "es" %}{% assign es = true %}{% endif %}
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% for category in site.publication_category %}
+{% assign items = pubs | where: "category", category[0] %}
+{% if items.size > 0 %}
+<h2>{% if es %}{{ category[1].title_es | default: category[1].title }}{% else %}{{ category[1].title }}{% endif %}</h2>
+<ul>
+{% for p in items %}
+  <li><strong><a href="{{ p.url }}">{{ p.title }}</a></strong><br>
+  <small>{{ p.date | date: "%Y" }} · <i>{{ p.venue }}</i>{% if p.paperurl %} · <a href="{{ p.paperurl }}">{% if es %}Ver artículo{% else %}View article{% endif %}</a>{% endif %}</small></li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endfor %}
