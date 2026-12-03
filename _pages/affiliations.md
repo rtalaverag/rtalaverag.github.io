@@ -6,47 +6,29 @@ author_profile: true
 lang_alt: /en/affiliations/
 ---
 
-## <a href="https://www.ucm.es/tgis/">Transport, Infrastructure and Territory research group (t-GIS) (Ref-940077)</a>
-Profesor Permanente Laboral  
-Departamento de Geografía  
-Universidad Complutense de Madrid
-Madrid (España)  
-2026 - Actualidad  
+<h2>Trayectoria</h2>
+<ul>
+  <li><strong>Profesor Permanente Laboral</strong><br>
+  <small>2026 – Actualidad · Departamento de Geografía, Universidad Complutense de Madrid<br>
+  <a href="https://www.ucm.es/tgis/">Transport, Infrastructure and Territory (t-GIS, 940077)</a></small></li>
+  <li><strong>Profesor Ayudante Doctor</strong><br>
+  <small>2021 – 2026 · Departamento de Geografía, Universidad Complutense de Madrid<br>
+  <a href="https://www.ucm.es/tgis/">Transport, Infrastructure and Territory (t-GIS, 940077)</a></small></li>
+  <li><strong>Investigador Posdoctoral Juan de la Cierva Formación</strong><br>
+  <small>2018 – 2021 · Departamento de Geografía, Universidad Complutense de Madrid<br>
+  <a href="https://www.ucm.es/tgis/">Transport, Infrastructure and Territory (t-GIS, 940077)</a></small></li>
+  <li><strong>Investigador Predoctoral</strong><br>
+  <small>2010 – 2017 · Departamento de Urbanística y Ordenación del Territorio, Universidad de Granada<br>
+  <a href="https://territorialcluster.ugr.es/">Environmental Planning Lab (LABPLAM, RNM-034)</a></small></li>
+  <li><strong>Investigador Predoctoral</strong><br>
+  <small>2009 – 2010 · Departamento de Expresión Gráfica Arquitectónica y en la Ingeniería, Universidad de Granada<br>
+  <a href="https://rnm357.ugr.es/">Urbanism and Spatial Planning Lab (RNM-357)</a></small></li>
+</ul>
 
-
-## <a href="https://www.ucm.es/tgis/">Transport, Infrastructure and Territory research group (t-GIS) (Ref-940077)</a>
-Profesor Ayudante Doctor  
-Departamento de Geografía  
-Universidad Complutense de Madrid
-Madrid (España)  
-2021 - 2026  
-
-
-## <a href="https://www.ucm.es/tgis/">Transport, Infrastructure and Territory research group (t-GIS) (Ref-940077)</a>
-Investigador Posdoctoral - Juan de la Cierva Formación  
-Departamento de Geografía  
-Universidad Complutense de Madrid
-Madrid (España)  
-2018 - 2021  
-
-
-## <a href="https://territorialcluster.ugr.es/">Environmental Planning Lab (LABPLAM) (RNM-034)</a>
-Investigador Predoctoral  
-Departamento de Urbanística y Ordenación del Territorio  
-Universidad de Granada  
-Granada (España)  
-2010 - 2017  
-
-## <a href="https://rnm357.ugr.es/">Urbanism and Spatial Planning Lab (RNM-357)</a>
-Investigador Predoctoral  
-Departamento de Expresión Gráfica Arquitectónica y en la Ingeniería  
-Universidad de Granada  
-Granada (España)  
-2009 - 2010  
-
-# Asociaciones
-
-Colegio de Ambientólogos de Andalucía (COAMBA)   
-Asociación Española de Geografía (AGE)   
-Asociación QGIS España      
-Network on European Communications and Transport Activities Research (NECTAR)   
+<h2>Asociaciones</h2>
+<ul>
+  <li><small>Colegio de Ambientólogos de Andalucía (COAMBA)</small></li>
+  <li><small>Asociación Española de Geografía (AGE)</small></li>
+  <li><small>Asociación QGIS España</small></li>
+  <li><small>Network on European Communications and Transport Activities Research (NECTAR)</small></li>
+</ul>
