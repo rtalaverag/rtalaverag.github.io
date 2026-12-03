@@ -113,30 +113,5 @@ var addressPoints = [
     "Evaluaci\u00f3n del nivel de servicio peatonal en Madrid a partir de datos de sensores fijos<br />Universidad de Zaragoza; Zaragoza, Spain",
     41.6915847,
     -0.9101268
-  ],
-  [
-    "An\u00e1lisis r\u00e1ster con QGIS<br />Faculty of Geography and History, Complutense University of Madrid; Madrid, Spain",
-    40.416782,
-    -3.703507
-  ],
-  [
-    "Pedestrian accessibility to public space: the implication of the urban form in the city of Granada<br />Porto University; Porto, Portugal",
-    41.1502195,
-    -8.6103497
-  ],
-  [
-    "Pobreza de transporte en Espa\u00f1a: diagn\u00f3stico territorial mediante indicadores de disponibilidad, accesibilidad y asequibilidad<br />XXI Congreso Nacional de Tecnolog\u00edas de la Informaci\u00f3n Geogr\u00e1fica; Madrid, Espa\u00f1a",
-    40.416782,
-    -3.703507
-  ],
-  [
-    "Wait or Divert? The Impact of Pedestrian Traffic Lights on the X-Minute City<br />NECTAR Cluster 4/6 Workshop: Empowering Transitions to the X-Minute City; Porto, Portugal",
-    41.1502195,
-    -8.6103497
-  ],
-  [
-    "Introducci\u00f3n a ArcGIS Pro<br />Universidad Complutense de Madrid; Madrid, Spain",
-    40.416782,
-    -3.703507
   ]
 ];
