@@ -24,10 +24,12 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Ruben Talavera-Garcia"
-  pronouns         : "he/him"  
+  pronouns         : "he/him"
+  pronouns_es      : "él"
   bio              : "Researcher in active mobility and associate professor"
   bio_es           : "Investigador en movilidad activa y profesor permanente laboral"
   location         : "Madrid, Spain"
+  location_es      : "Madrid, España"
   employer         : "tGIS - UCM"
   uri              : "https://www.ucm.es/tgis"
   email            : "rtalaveragarcia@ucm.es"
@@ -144,9 +146,14 @@ og_image                 : "/images/profile.png" # Open Graph/Twitter default si
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Ruben Talavera-Garcia"
+  links:
+    - "https://orcid.org/0000-0003-4749-3546"
+    - "https://scholar.google.es/citations?user=3QOiyqUAAAAJ&hl=es"
+    - "https://www.scopus.com/authid/detail.uri?authorId=55670965400"
+    - "https://www.researchgate.net/profile/Ruben_Talavera-Garcia"
+    - "https://github.com/rtalaverag"
 
 
 # Analytics

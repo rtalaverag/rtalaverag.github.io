@@ -95,7 +95,7 @@ var addressPoints = [
     -3.5995337
   ],
   [
-    "Evaluaci\u00f3n del efecto de la pandemia de COVID-19 en el uso del transporte p\u00fablico en la ciudad de Santa Fe de la Vera Cruz, Argentina<br />Universidad de Castilla la Mancha; C\u00e1ceres, Spain",
+    "Evaluaci\u00f3n del efecto de la pandemia de COVID-19 en el uso del transporte p\u00fablico en la ciudad de Santa Fe de la Vera Cruz, Argentina<br />Universidad de Extremadura; C\u00e1ceres, Spain",
     39.4745175,
     -6.3716761
   ]

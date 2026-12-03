@@ -1,0 +1,12 @@
+{% assign es = false %}{% if page.locale contains "es" %}{% assign es = true %}{% endif %}
+{% assign groups = "research,contracts,teaching" | split: "," %}
+{% for g in groups %}
+<h2>{% case g %}{% when "research" %}{% if es %}Proyectos de investigación competitivos{% else %}Competitive research projects{% endif %}{% when "contracts" %}{% if es %}Contratos y convenios{% else %}Research contracts and agreements{% endif %}{% else %}{% if es %}Innovación docente{% else %}Teaching innovation{% endif %}{% endcase %}</h2>
+{% assign items = site.data.projects | where: "group", g %}
+<ul>
+{% for p in items %}
+  <li><strong>{{ p.title }}</strong><br>
+  <small>{{ p.start }}{% if p.end != p.start %}–{{ p.end }}{% endif %} · {% if es %}{{ p.funder_es }}{% else %}{{ p.funder_en }}{% endif %}{% case p.role %}{% when "pi" %} · {% if es %}Investigador principal{% else %}Principal investigator{% endif %}{% when "team" %} · {% if es %}Equipo investigador{% else %}Research team{% endif %}{% when "member" %} · {% if es %}Miembro del equipo{% else %}Team member{% endif %}{% when "collaborator" %} · {% if es %}Investigador colaborador{% else %}Collaborating researcher{% endif %}{% when "contract" %} · {% if es %}Contrato de investigación{% else %}Research contract{% endif %}{% when "grant" %} · {% if es %}Beca de investigación{% else %}Research grant{% endif %}{% endcase %}{% if p.pi %} · {% if es %}IP{% else %}PI{% endif %}: {{ p.pi }}{% endif %}</small></li>
+{% endfor %}
+</ul>
+{% endfor %}

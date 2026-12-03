@@ -46,6 +46,10 @@
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
+  {% if page.lang_alt %}
+  <link rel="alternate" hreflang="{% if page.locale contains 'en' %}en{% else %}es{% endif %}" href="{{ page.url | prepend: seo_url }}">
+  <link rel="alternate" hreflang="{% if page.locale contains 'en' %}es{% else %}en{% endif %}" href="{{ page.lang_alt | prepend: seo_url }}">
+  {% endif %}
 {% endif %}
 
 {% if site.twitter.username %}

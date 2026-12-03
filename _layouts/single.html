@@ -31,7 +31,7 @@ layout: default
             <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
           {% endif %}
         {% if page.modified %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[page.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
+          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[page.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{% if page.locale contains "es" %}{{ page.modified | date: "%d/%m/%Y" }}{% else %}{{ page.modified | date: "%B %d, %Y" }}{% endif %}</time></p>
         {% endif %}
         
         {% if page.collection == 'teaching' %}
@@ -39,7 +39,7 @@ layout: default
         {% elsif page.venue and page.date %}
           <p>{% if page.locale contains "es" %}Publicado en{% else %}Published in{% endif %} <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[page.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
+          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[page.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.locale contains "es" %}{{ page.date | default: "1900-01-01" | date: "%d/%m/%Y" }}{% else %}{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}{% endif %}</time></p>
         {% endif %}    
         </header>
       {% endunless %}

@@ -2,6 +2,8 @@
 main:
   - title: "Afiliaciones"
     url: /affiliations/
+  - title: "Proyectos"
+    url: /projects/
   - title: "Publicaciones"
     url: /publications/
   - title: "Docencia"
@@ -14,6 +16,8 @@ main:
 main_en:
   - title: "Affiliations"
     url: /en/affiliations/
+  - title: "Projects"
+    url: /en/projects/
   - title: "Publications"
     url: /en/publications/
   - title: "Teaching"

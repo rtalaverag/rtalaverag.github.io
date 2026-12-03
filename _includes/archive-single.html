@@ -43,7 +43,7 @@
         {% elsif post.collection == 'publications' %}
           <p>{% if page.locale contains "es" %}Publicado en{% else %}Published in{% endif %} <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}{% if post.paperurl %} · <a href="{{ post.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}View article{% endif %}</a>{% endif %}</p>
         {% elsif post.date %}
-         <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[page.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
+         <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[page.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{% if page.locale contains "es" %}{{ post.date | default: "1900-01-01" | date: "%d/%m/%Y" }}{% else %}{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}{% endif %}</time></p>
         {% endif %}
 
     {% if post.excerpt and site.read_more != 'enabled' %}
