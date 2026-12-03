@@ -1,0 +1,13 @@
+{% assign es = false %}{% if page.locale contains "es" %}{% assign es = true %}{% endif %}
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% assign groups = "Conference|Conferencia,Seminario,Cursos|Tutorial" | split: "," %}
+{% for group in groups %}
+{% assign types = group | split: "|" %}
+<h2>{% case types[0] %}{% when "Conference" %}{% if es %}Conferencias{% else %}Conferences{% endif %}{% when "Seminario" %}{% if es %}Seminarios{% else %}Seminars{% endif %}{% else %}{% if es %}Cursos y tutoriales{% else %}Courses and tutorials{% endif %}{% endcase %}</h2>
+<ul>
+{% for t in talks %}{% if types contains t.type %}
+  <li><strong><a href="{{ t.url }}">{{ t.title }}</a></strong><br>
+  <small>{{ t.date | date: "%Y" }} · <i>{{ t.venue }}</i>{% if t.location %} · {{ t.location }}{% endif %}</small></li>
+{% endif %}{% endfor %}
+</ul>
+{% endfor %}

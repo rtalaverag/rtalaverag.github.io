@@ -12,8 +12,6 @@ lang_alt: /en/talks/
 
 {% endif %}
 
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+{% include talks-list.html %}
 
 <iframe src="/talkmap/map.html" height="800" width="100%" style="border:none;"></iframe>
