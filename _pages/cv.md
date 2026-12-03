@@ -3,6 +3,7 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+lang_alt: /en/cv/
 redirect_from:
   - /resume
 ---
@@ -11,7 +12,7 @@ redirect_from:
 
 ## Educación
 
-* Doctor en Ciencias Ambientales. Universidad de Granada, 2017. Programa en Ingeniería Civil y Arquitectura.    
+* Doctor en Ingeniería Civil y Arquitectura. Universidad de Granada, 2017.    
 * Diploma de Estudios Avanzados. Universidad de Granada, 2010. Programa en Urbanística, Ordenación del Territorio y Medio Ambiente.  
 * Máster en Gestión de Sistemas de Información Geográfica. Universidad de Girona, 2010.  
 * Licenciatura en Ciencias Ambientales. Universidad de Granada, 2008.  

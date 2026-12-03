@@ -1,21 +1,24 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-
+# Menús por idioma (es = por defecto, en = páginas bajo /en/)
 main:
-  - title: "Affiliations"
+  - title: "Afiliaciones"
     url: /affiliations/
-
-  - title: "Publications"
+  - title: "Publicaciones"
     url: /publications/
-
-  - title: "Teaching"
+  - title: "Docencia"
     url: /teaching/
-
-  - title: "Talks and Courses"
+  - title: "Ponencias y cursos"
     url: /talks/
-
   - title: "CV"
     url: /cv/
+
+main_en:
+  - title: "Affiliations"
+    url: /en/affiliations/
+  - title: "Publications"
+    url: /en/publications/
+  - title: "Teaching"
+    url: /en/teaching/
+  - title: "Talks and Courses"
+    url: /en/talks/
+  - title: "CV"
+    url: /en/cv/

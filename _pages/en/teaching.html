@@ -1,0 +1,14 @@
+---
+layout: archive
+title: "Teaching"
+permalink: /en/teaching/
+author_profile: true
+lang_alt: /teaching/
+locale: en-US
+---
+
+{% include base_path %}
+
+{% for post in site.teaching reversed %}
+  {% include archive-single.html %}
+{% endfor %}

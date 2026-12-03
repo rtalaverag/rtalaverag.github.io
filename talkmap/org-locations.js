@@ -5,9 +5,9 @@ var addressPoints = [
     -2.99168
   ],
   [
-    "Big Data en la planificaci\u00f3n del transporte urbano<br />Universidad Nacional del Litoral; Santa Fe de la Veracruz, Argentina",
-    19.2119453,
-    -96.2717202
+    "Big Data en la planificaci\u00f3n del transporte urbano<br />Universidad Nacional del Litoral; Santa Fe, Argentina",
+    -31.6333,
+    -60.7000
   ],
   [
     "Pedestrian mobility: definition, evaluation and prospects<br />University College Dublin; Dublin, Ireland",
@@ -30,9 +30,9 @@ var addressPoints = [
     -3.703507
   ],
   [
-    "Big Data geolocalizado<br />Universidad Nacional del Litoral; Santa Fe de la Veracruz, Argentina",
-    19.2119453,
-    -96.2717202
+    "Big Data geolocalizado<br />Universidad Nacional del Litoral; Santa Fe, Argentina",
+    -31.6333,
+    -60.7000
   ],
   [
     "Introducci\u00f3n al software libre QGIS<br />Faculty of Geography and History, Complutense University of Madrid; Madrid, Spain",

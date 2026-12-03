@@ -17,7 +17,7 @@ de datos espaciales Geopandas.
     <a href="{{ site.baseurl }}{{ post.url }}">Read more</a>
 {% endif %}
 
-El desarrollo del script está basado en la código de [Jorge Monge](https://github.com/Jorge-Monge/cadastral_mapping)
+El desarrollo del script está basado en el código de [Jorge Monge](https://github.com/Jorge-Monge/cadastral_mapping)
 que ha sido adaptado para poder ser usado con cualquier ciudad de España.   
 
 

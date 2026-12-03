@@ -1,5 +1,5 @@
 ---
-title: "Máster Univiersitario en Ciudades Inteligentes y Sostenibles"
+title: "Máster Universitario en Ciudades Inteligentes y Sostenibles"
 collection: teaching
 type: "Posgrado"
 permalink:

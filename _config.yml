@@ -7,13 +7,13 @@
 # server process.
 
 # Site Settings
-locale                   : "en-US"
+locale                   : "es-ES"
 site_theme               : "mint" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Ruben Talavera - Garcia"
+title                    : "Ruben Talavera-Garcia"
 title_separator          : "-"
 name                     : &name "Ruben Talavera-Garcia"
 description              : &description "Researcher in active mobility and associate professor"
-url                      : https://rtalaverag.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://www.rtalaverag.com # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "rtalaverag/rtalaverag.github.io"
 
@@ -24,8 +24,9 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Ruben Talavera-Garcia"
-  pronouns         : "he/his"  
+  pronouns         : "he/him"  
   bio              : "Researcher in active mobility and associate professor"
+  bio_es           : "Investigador en movilidad activa y profesor permanente laboral"
   location         : "Madrid, Spain"
   employer         : "tGIS - UCM"
   uri              : "https://www.ucm.es/tgis"
@@ -78,14 +79,17 @@ author:
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   manuscripts:
-    title: 'Journal Articles' 
+    title: 'Journal Articles'
+    title_es: 'Artículos en revistas'
   books:
-    title: 'Book Chapters'   
+    title: 'Book Chapters'
+    title_es: 'Capítulos de libro'
   conferences:
     title: 'Conference Papers'
+    title_es: 'Comunicaciones en congresos'
 
 # Site Settings
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
+teaser                   :  # filename of fallback teaser image placed in /images/
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : false
@@ -136,7 +140,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "/images/profile.png" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -219,9 +223,6 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
   talks:
     output: true
     permalink: /:collection/:path/
@@ -229,6 +230,11 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # all files: default language is Spanish
+  - scope:
+      path: ""
+    values:
+      locale: es-ES
   # _posts
   - scope:
       path: ""
@@ -265,15 +271,6 @@ defaults:
       author_profile: true
       share: false
       comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: false
-      comment: true
   # _talks
   - scope:
       path: ""

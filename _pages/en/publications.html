@@ -1,0 +1,38 @@
+---
+layout: archive
+title: "Publications"
+permalink: /en/publications/
+author_profile: true
+lang_alt: /publications/
+locale: en-US
+---
+
+{% if site.author.googlescholar %}
+  <div class="wordwrap">{% if page.locale contains "es" %}También puedes encontrar mis artículos en <a href="{{site.author.googlescholar}}">mi perfil de Google Scholar</a>.{% else %}You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.{% endif %}</div>
+{% endif %}
+
+{% include base_path %}
+
+<!-- New style rendering if publication categories are defined -->
+{% if site.publication_category %}
+  {% for category in site.publication_category %}
+    {% assign title_shown = false %}
+    {% for post in site.publications reversed %}
+      {% if post.category != category[0] %}
+        {% continue %}
+      {% endif %}
+      {% unless title_shown %}
+        <h2>{% if page.locale contains "es" %}{{ category[1].title_es | default: category[1].title }}{% else %}{{ category[1].title }}{% endif %}</h2><hr />
+        {% assign title_shown = true %}
+      {% endunless %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endfor %}
+{% else %}
+  {% for post in site.publications reversed %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}
+
+
+

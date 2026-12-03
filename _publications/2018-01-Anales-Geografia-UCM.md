@@ -2,7 +2,9 @@
 title: "Aproximación a los entornos peatonales a través de una encuesta a la población aplicación a la ciudad de Granada"
 collection: publications
 category: manuscripts
-permalink: /_publications/2018-01-Anales-Geografia-UCM
+permalink: /publications/2018-01-Anales-Geografia-UCM
+redirect_from:
+  - /_publications/2018-01-Anales-Geografia-UCM
 excerpt:
 date: 2018-01-01
 venue: 'Anales de Geografía de la Universidad Complutense'
