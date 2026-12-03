@@ -9,24 +9,41 @@
   {% if cv_pdf %}<a class="btn" href="/files/cv.pdf">{% if en %}Download CV (PDF){% else %}Descargar CV (PDF){% endif %}</a>{% endif %}
 </div>
 
+<figure class="home-figure">
+  <a href="/images/bicimad-flows.jpg"><img src="/images/bicimad-maps.jpg" width="1227" height="884" alt="{% if en %}Two maps of frequent BiciMAD users' trips in Madrid: working days (left) and weekends (right){% else %}Dos mapas de los viajes de usuarios frecuentes de BiciMAD en Madrid: días laborables (izquierda) y fines de semana (derecha){% endif %}"></a>
+  <figcaption>{% if en %}BiciMAD flows in Madrid: frequent users on working days (left) and weekends (right). Click for the full figure.{% else %}Flujos de BiciMAD en Madrid: usuarios frecuentes en días laborables (izquierda) y fines de semana (derecha). Pulsa para ver la lámina completa.{% endif %}
+  Talavera-García, Romanillos &amp; Arias-Molinares (2021), <a href="https://doi.org/10.1080/17445647.2020.1866697"><i>Journal of Maps</i></a>.</figcaption>
+</figure>
+
+{% assign projects = site.data.projects | where_exp: "p", "p.group != 'teaching'" %}
+<div class="home-stats">
+  <a href="{{ pubs_url }}"><b>{{ site.publications.size }}</b>{% if en %}publications{% else %}publicaciones{% endif %}</a>
+  <a href="{% if en %}/en/projects/{% else %}/projects/{% endif %}"><b>{{ projects.size }}</b>{% if en %}projects and contracts{% else %}proyectos y contratos{% endif %}</a>
+  <a href="{{ talks_url }}"><b>{{ site.talks.size }}</b>{% if en %}talks and courses{% else %}ponencias y cursos{% endif %}</a>
+</div>
+
 ## {% if en %}Research lines{% else %}Líneas de investigación{% endif %}
 
 <div class="home-cards">
-  <div class="home-card">
-    <h3>{% if en %}Public transport accessibility{% else %}Accesibilidad al transporte público{% endif %}</h3>
-    <p>{% if en %}Access to stations and services, light rail and metropolitan planning.{% else %}Acceso a estaciones y servicios, metro ligero y planificación metropolitana.{% endif %}</p>
+  <div class="home-card line-transit">
+    <h3><a href="{{ pubs_url }}?linea=transit">{% if en %}Public transport and accessibility{% else %}Transporte público y accesibilidad{% endif %}</a></h3>
+    <p>{% if en %}Access to stations and services, light rail and transport poverty.{% else %}Acceso a estaciones y servicios, metro ligero y pobreza de transporte.{% endif %}</p>
   </div>
-  <div class="home-card">
-    <h3>{% if en %}Pedestrian mobility and urban design{% else %}Movilidad peatonal y diseño urbano{% endif %}</h3>
+  <div class="home-card line-walk">
+    <h3><a href="{{ pubs_url }}?linea=walk">{% if en %}Pedestrian mobility and urban design{% else %}Movilidad peatonal y diseño urbano{% endif %}</a></h3>
     <p>{% if en %}Walkability, pedestrian level of service and space syntax.{% else %}Calidad y nivel de servicio peatonal y sintaxis espacial.{% endif %}</p>
   </div>
-  <div class="home-card">
-    <h3>{% if en %}Micromobility{% else %}Micromovilidad{% endif %}</h3>
+  <div class="home-card line-micro">
+    <h3><a href="{{ pubs_url }}?linea=micro">{% if en %}Micromobility{% else %}Micromovilidad{% endif %}</a></h3>
     <p>{% if en %}Bike-sharing and shared mobility flows, such as BiciMAD in Madrid.{% else %}Flujos de bicicleta y movilidad compartida, como BiciMAD en Madrid.{% endif %}</p>
   </div>
-  <div class="home-card">
-    <h3>{% if en %}Mobile phone data and parks{% else %}Telefonía móvil y parques{% endif %}</h3>
+  <div class="home-card line-data">
+    <h3><a href="{{ pubs_url }}?linea=data">{% if en %}Parks and mobile phone data{% else %}Parques y telefonía móvil{% endif %}</a></h3>
     <p>{% if en %}Big data to estimate who uses parks and tourist mobility patterns.{% else %}Big data para estimar el uso de los parques y los patrones de movilidad turística.{% endif %}</p>
+  </div>
+  <div class="home-card line-territory">
+    <h3><a href="{{ pubs_url }}?linea=territory">{% if en %}Territory and planning{% else %}Territorio y planificación{% endif %}</a></h3>
+    <p>{% if en %}Metropolitan planning, rural landscape and environmental planning frameworks.{% else %}Planificación metropolitana, paisaje rural y marco ambiental del urbanismo.{% endif %}</p>
   </div>
 </div>
 

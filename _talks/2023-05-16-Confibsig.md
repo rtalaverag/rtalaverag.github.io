@@ -6,4 +6,5 @@ permalink: /talks-description/2023-05-Confibsig
 venue: "Universidad de Extremadura"
 date: 2023-05-16
 location: "Cáceres, Spain"
+lines: ["transit"]
 ---

@@ -1,0 +1,6 @@
+{% assign es = false %}{% if page.locale contains "es" %}{% assign es = true %}{% endif %}
+<div class="line-filter" hidden>
+  <button type="button" data-line="" aria-pressed="true">{% if es %}Todas{% else %}All{% endif %}</button>
+  {% for l in site.data.lines %}<button type="button" class="line-{{ l.id }}" data-line="{{ l.id }}" aria-pressed="false">{% if es %}{{ l.es }}{% else %}{{ l.en }}{% endif %}</button>
+  {% endfor %}
+</div>

@@ -1,13 +1,14 @@
 {% assign es = false %}{% if page.locale contains "es" %}{% assign es = true %}{% endif %}
+{% include line-filter.html %}
 {% assign talks = site.talks | sort: "date" | reverse %}
-{% assign groups = "Conference|Conferencia,Seminario,Cursos|Tutorial" | split: "," %}
-{% for group in groups %}
-{% assign types = group | split: "|" %}
-<h2>{% case types[0] %}{% when "Conference" %}{% if es %}Conferencias{% else %}Conferences{% endif %}{% when "Seminario" %}{% if es %}Seminarios{% else %}Seminars{% endif %}{% else %}{% if es %}Cursos y tutoriales{% else %}Courses and tutorials{% endif %}{% endcase %}</h2>
-<ul>
-{% for t in talks %}{% if types contains t.type %}
-  <li><strong><a href="{{ t.url }}">{{ t.title }}</a></strong><br>
-  <small>{{ t.date | date: "%Y" }} · <i>{{ t.venue }}</i>{% if t.location %} · {{ t.location }}{% endif %}</small></li>
-{% endif %}{% endfor %}
-</ul>
+{% assign year = "" %}
+{% for t in talks %}
+{% capture y %}{{ t.date | date: "%Y" }}{% endcapture %}
+{% if y != year %}{% unless year == "" %}</ul></section>{% endunless %}{% assign year = y %}
+<section class="filter-group"><h2>{{ year }}</h2>
+<ul>{% endif %}
+  <li data-lines="{{ t.lines | join: ' ' }}"><strong><a href="{{ t.url }}">{{ t.title }}</a></strong><br>
+  <small>{% case t.type %}{% when "Seminario" %}{% if es %}Seminario{% else %}Seminar{% endif %}{% when "Cursos", "Tutorial" %}{% if es %}Curso{% else %}Course{% endif %}{% else %}{% if es %}Conferencia{% else %}Conference{% endif %}{% endcase %} · <i>{{ t.venue }}</i>{% if t.location %} · {{ t.location }}{% endif %}</small><br>
+  {% include line-tags.html lines=t.lines %}</li>
 {% endfor %}
+{% unless year == "" %}</ul></section>{% endunless %}

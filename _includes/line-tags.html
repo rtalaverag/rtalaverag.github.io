@@ -1,0 +1,1 @@
+{% for id in include.lines %}{% assign l = site.data.lines | where: "id", id | first %}<span class="line-tag line-{{ id }}">{% if page.locale contains "es" %}{{ l.es }}{% else %}{{ l.en }}{% endif %}</span> {% endfor %}

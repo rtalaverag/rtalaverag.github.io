@@ -8,4 +8,6 @@ date: 2021-01-07
 venue: 'Journal of Maps'
 paperurl: 'https://doi.org/10.1080/17445647.2020.1866697'
 citation: 'Ruben Talavera-Garcia, Gustavo Romanillos & Daniela Arias-Molinares (2021) Examining spatio-temporal mobility patterns of bike-sharing systems: the case of BiciMAD (Madrid), <i>Journal of Maps</i>, 17:1, 7-13, https://doi.org/10.1080/17445647.2020.1866697'
+lines: ["micro"]
+authors: ["R. Talavera-García", "G. Romanillos", "D. Arias-Molinares"]
 ---
