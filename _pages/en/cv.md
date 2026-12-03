@@ -7,8 +7,6 @@ lang_alt: /cv/
 locale: en-US
 ---
 
-{% include base_path %}
-
 ## Education
 
 * PhD in Civil Engineering and Architecture. University of Granada, 2017.    
@@ -18,18 +16,12 @@ locale: en-US
 
 ## Publications
 
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+{% include cv-lists.html section="publications" %}
 
 ## Teaching
 
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+{% include cv-lists.html section="teaching" %}
 
 ## Talks and courses
 
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
+{% include cv-lists.html section="talks" %}

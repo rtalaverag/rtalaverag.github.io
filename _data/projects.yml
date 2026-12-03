@@ -157,6 +157,7 @@
   funder_es: "Universidad Complutense de Madrid"
   funder_en: "Complutense University of Madrid"
   pi: "Borja Moya Gómez"
+  url: "https://hdl.handle.net/20.500.14352/132136"
 - group: "teaching"
   start: 2023
   end: 2024
@@ -164,6 +165,7 @@
   funder_es: "Universidad Complutense de Madrid"
   funder_en: "Complutense University of Madrid"
   pi: "Luis Miguel Tanarro García"
+  url: "https://hdl.handle.net/20.500.14352/113837"
 - group: "teaching"
   start: 2022
   end: 2023
@@ -171,13 +173,15 @@
   funder_es: "Universidad Complutense de Madrid"
   funder_en: "Complutense University of Madrid"
   role: "pi"
+  url: "https://hdl.handle.net/20.500.14352/92242"
 - group: "teaching"
   start: 2020
   end: 2021
-  title: "BLOGGIS. Espacio virtual de difusión y discusión de material docente sobre SIG"
+  title: "BLOGtGIS. Espacio virtual de difusión y discusión de material docente sobre SIG"
   funder_es: "Universidad Complutense de Madrid"
   funder_en: "Complutense University of Madrid"
   pi: "Gustavo Romanillos Arroyo"
+  url: "https://hdl.handle.net/20.500.14352/5290"
 - group: "teaching"
   start: 2019
   end: 2020
@@ -185,6 +189,7 @@
   funder_es: "Universidad Complutense de Madrid"
   funder_en: "Complutense University of Madrid"
   pi: "Ana Margarida Condeço Melhorado"
+  url: "https://hdl.handle.net/20.500.14352/9525"
 - group: "teaching"
   start: 2011
   end: 2012

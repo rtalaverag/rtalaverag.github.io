@@ -1,0 +1,25 @@
+{% if include.section == "publications" %}
+<ul>
+{% assign items = site.publications | sort: "date" | reverse %}
+{% for p in items %}
+  <li><small>{{ p.citation }} <a href="{{ p.url }}" aria-label="{% if page.locale contains "es" %}Ficha{% else %}Details{% endif %}: {{ p.title | escape }}">{% if page.locale contains "es" %}Ficha{% else %}Details{% endif %}</a></small></li>
+{% endfor %}
+</ul>
+{% elsif include.section == "teaching" %}
+<ul>
+{% assign items = site.teaching | sort: "date" | reverse %}
+{% for c in items %}
+  <li><strong><a href="{{ c.url }}">{{ c.title }}</a></strong><br>
+  <small>{{ c.venue }}</small>
+  <div class="compact-subjects">{{ c.content | markdownify }}</div></li>
+{% endfor %}
+</ul>
+{% else %}
+<ul>
+{% assign items = site.talks | sort: "date" | reverse %}
+{% for t in items %}
+  <li><strong><a href="{{ t.url }}">{{ t.title }}</a></strong><br>
+  <small>{{ t.date | date: "%Y" }} · <i>{{ t.venue }}</i>{% if t.location %} · {{ t.location }}{% endif %}</small></li>
+{% endfor %}
+</ul>
+{% endif %}

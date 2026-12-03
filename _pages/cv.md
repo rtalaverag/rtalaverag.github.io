@@ -8,8 +8,6 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
-
 ## Educación
 
 * Doctor en Ingeniería Civil y Arquitectura. Universidad de Granada, 2017.    
@@ -19,18 +17,12 @@ redirect_from:
 
 ## Publicaciones
 
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+{% include cv-lists.html section="publications" %}
 
 ## Docencia
 
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+{% include cv-lists.html section="teaching" %}
 
 ## Ponencias y cursos
 
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
+{% include cv-lists.html section="talks" %}
