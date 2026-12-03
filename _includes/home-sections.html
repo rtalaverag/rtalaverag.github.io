@@ -1,0 +1,59 @@
+{% comment %} Bloques de portada. Idioma según page.locale. No se publica correo electrónico. {% endcomment %}
+{% assign en = false %}{% if page.locale contains "en" %}{% assign en = true %}{% endif %}
+{% if en %}{% assign pubs_url = "/en/publications/" %}{% assign cv_url = "/en/cv/" %}{% assign talks_url = "/en/talks/" %}{% else %}{% assign pubs_url = "/publications/" %}{% assign cv_url = "/cv/" %}{% assign talks_url = "/talks/" %}{% endif %}
+{% assign cv_pdf = site.static_files | where: "path", "/files/cv.pdf" | first %}
+
+<div class="home-actions">
+  <a class="btn btn--primary" href="{{ pubs_url }}">{% if en %}Publications{% else %}Publicaciones{% endif %}</a>
+  <a class="btn" href="{{ cv_url }}">CV</a>
+  {% if cv_pdf %}<a class="btn" href="/files/cv.pdf">{% if en %}Download CV (PDF){% else %}Descargar CV (PDF){% endif %}</a>{% endif %}
+</div>
+
+## {% if en %}Research lines{% else %}Líneas de investigación{% endif %}
+
+<div class="home-cards">
+  <div class="home-card">
+    <h3>{% if en %}Public transport accessibility{% else %}Accesibilidad al transporte público{% endif %}</h3>
+    <p>{% if en %}Access to stations and services, light rail and metropolitan planning.{% else %}Acceso a estaciones y servicios, metro ligero y planificación metropolitana.{% endif %}</p>
+  </div>
+  <div class="home-card">
+    <h3>{% if en %}Pedestrian mobility and urban design{% else %}Movilidad peatonal y diseño urbano{% endif %}</h3>
+    <p>{% if en %}Walkability, pedestrian level of service and space syntax.{% else %}Calidad y nivel de servicio peatonal y sintaxis espacial.{% endif %}</p>
+  </div>
+  <div class="home-card">
+    <h3>{% if en %}Micromobility{% else %}Micromovilidad{% endif %}</h3>
+    <p>{% if en %}Bike-sharing and shared mobility flows, such as BiciMAD in Madrid.{% else %}Flujos de bicicleta y movilidad compartida, como BiciMAD en Madrid.{% endif %}</p>
+  </div>
+  <div class="home-card">
+    <h3>{% if en %}Mobile phone data and parks{% else %}Telefonía móvil y parques{% endif %}</h3>
+    <p>{% if en %}Big data to estimate who uses parks and tourist mobility patterns.{% else %}Big data para estimar el uso de los parques y los patrones de movilidad turística.{% endif %}</p>
+  </div>
+</div>
+
+## {% if en %}Recent publications{% else %}Publicaciones recientes{% endif %}
+
+<ul class="home-list">
+{% assign recent_pubs = site.publications | sort: "date" | reverse %}
+{% for p in recent_pubs limit: 4 %}
+  <li><a href="{{ p.url }}">{{ p.title }}</a><br><small><i>{{ p.venue }}</i>, {{ p.date | date: "%Y" }}{% if p.paperurl %} · <a href="{{ p.paperurl }}">DOI</a>{% endif %}</small></li>
+{% endfor %}
+</ul>
+<p><a href="{{ pubs_url }}">{% if en %}All publications →{% else %}Todas las publicaciones →{% endif %}</a></p>
+
+## {% if en %}Latest talks{% else %}Últimas ponencias{% endif %}
+
+<ul class="home-list">
+{% assign recent_talks = site.talks | sort: "date" | reverse %}
+{% for t in recent_talks limit: 3 %}
+  <li>{{ t.title }}<br><small>{{ t.venue }}{% if t.location %} · {{ t.location }}{% endif %}, {{ t.date | date: "%Y" }}</small></li>
+{% endfor %}
+</ul>
+<p><a href="{{ talks_url }}">{% if en %}All talks and courses →{% else %}Todas las ponencias y cursos →{% endif %}</a></p>
+
+## {% if en %}Contact and profiles{% else %}Contacto y perfiles{% endif %}
+
+{% if en %}Institutional contact details are available on the <a href="{{ site.author.uri }}">t-GIS research group page</a> at the Complutense University of Madrid. Academic profiles:{% else %}Los datos de contacto institucional están en la <a href="{{ site.author.uri }}">página del grupo de investigación t-GIS</a> de la Universidad Complutense de Madrid. Perfiles académicos:{% endif %}
+<a href="{{ site.author.orcid }}">ORCID</a> ·
+<a href="{{ site.author.googlescholar }}">Google Scholar</a> ·
+<a href="{{ site.author.scopus }}">Scopus</a> ·
+<a href="{{ site.author.researchgate }}">ResearchGate</a>

@@ -9,3 +9,5 @@ lang_alt: /
 Rubén Talavera García holds a Bachelor’s degree in Environmental Sciences and a PhD in Civil Engineering and Architecture from the University of Granada (formerly the PhD programme in Urbanism and Spatial Planning). He also holds a Master’s degree in Geographic Information Systems Management (UNIGIS) from the University of Girona. He was a Juan de la Cierva postdoctoral researcher funded by the Ministry of Science and Innovation from 2018 to 2021 in the Transport, Infrastructure and Territory (tGIS) research group at the Complutense University of Madrid (UCM). He is currently an Associate Professor in the Department of Geography at the UCM.
 
 His research focuses on public transport accessibility, pedestrian and active mobility, micromobility, park use and urban design, using mobile phone data, all supported by spatial analysis using Geographic Information Systems (GIS).
+
+{% include home-sections.html %}

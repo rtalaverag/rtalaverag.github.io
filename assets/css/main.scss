@@ -41,3 +41,10 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+// Portada
+.home-actions { margin: 1.5em 0; .btn { margin: 0 .5em .5em 0; } }
+.home-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14em, 1fr)); gap: 1em; margin-bottom: 1.5em; }
+.home-card { border: 1px solid rgba(128, 128, 128, .35); border-radius: 6px; padding: .8em 1em;
+  h3 { margin: 0 0 .3em; font-size: 1em; }
+  p { margin: 0; font-size: .85em; } }
+.home-list { padding-left: 1.2em; li { margin-bottom: .6em; } }
