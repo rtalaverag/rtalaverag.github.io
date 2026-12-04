@@ -1,5 +1,15 @@
 var addressPoints = [
   [
+    "Una metodolog\u00eda para evaluar la innovaci\u00f3n ambiental metropolitana del metro ligero<br />9\u00ba Congreso Nacional de Medio Ambiente; Madrid, Espa\u00f1a",
+    40.416782,
+    -3.703507
+  ],
+  [
+    "Verde urbano y calidad ambiental<br />9\u00ba Congreso Nacional de Medio Ambiente; Madrid, Espa\u00f1a",
+    40.416782,
+    -3.703507
+  ],
+  [
     "A framework to assess the innovation originated by the light rail in the Andalusian metropolitan areas<br />Madrid; Madrid, Spain",
     40.416782,
     -3.703507
@@ -8,6 +18,16 @@ var addressPoints = [
     "Light rail and planning. Innovations in Andalusian metropolitan areas<br />Liverpool University; Liverpool, United Kingdom",
     53.3933411,
     -2.9166389
+  ],
+  [
+    "Nuevo paisajismo-urban\u00edstico, una relaci\u00f3n din\u00e1mica<br />III Foro Urbano de Paisaje: Anillo verde, paisajes vivos; Vitoria-Gasteiz, Espa\u00f1a",
+    42.8505845,
+    -2.66145
+  ],
+  [
+    "Calidad ambiental del acceso al espacio p\u00fablico<br />VI Congreso Internacional de Ordenaci\u00f3n del Territorio; Pamplona, Espa\u00f1a",
+    42.815686,
+    -1.6522353
   ],
   [
     "Pedestrian accessibility to public space: the implication of the urban form in the city of Granada<br />Porto University; Porto, Portugal",
@@ -20,14 +40,34 @@ var addressPoints = [
     -9.1365919
   ],
   [
+    "INTEGRA-ME. Gu\u00eda metodol\u00f3gica para la integraci\u00f3n metropolitana de los sistemas de metro ligero<br />5\u00ba CONAMA Local; Vitoria-Gasteiz, Espa\u00f1a",
+    42.8505845,
+    -2.66145
+  ],
+  [
     "Improving pedestrian accessibility to public space through space syntax analysis<br />Pont\u00edfica Universidad Cat\u00f3lica de Chile; Santiago de Chile, Chile",
     -33.4376995,
     -70.6510671
   ],
   [
+    "Prospectiva sobre el cambio clim\u00e1tico y la planificaci\u00f3n urbana en las ciudades medias del litoral andaluz<br />Seminario Panor\u00e1micas, Fundaci\u00f3n Centro de Estudios Andaluces; Sevilla, Espa\u00f1a",
+    37.3886303,
+    -5.9953403
+  ],
+  [
+    "Valoraci\u00f3n de las estrategias de mitigaci\u00f3n del cambio clim\u00e1tico en la movilidad urbana de las ciudades medias del litoral andaluz<br />11\u00ba Congreso Nacional de Medio Ambiente; Madrid, Espa\u00f1a",
+    40.416782,
+    -3.703507
+  ],
+  [
     "Pedestrian mobility: definition, evaluation and prospects<br />University College Dublin; Dublin, Ireland",
     53.3493795,
     -6.2605593
+  ],
+  [
+    "Mapping centrality in minor rural road networks: multiple centrality assessment in a traditional agricultural landscape<br />6th Sustainable Development Symposium; Granada, Spain",
+    37.1734995,
+    -3.5995337
   ],
   [
     "Walking distance to transit: making public transport more human and successful<br />Facultad de Arquitectura, Universidad de Granada; Granada, Spain",
