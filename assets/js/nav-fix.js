@@ -113,6 +113,8 @@
     function updateNav() {
       if (!nav.offsetParent && getComputedStyle(nav).display === "none") return;
 
+      const wasOpen = !hiddenLinks.classList.contains("hidden");
+
       while (hiddenLinks.firstElementChild) {
         moveFirstHiddenToVisible();
       }
@@ -131,17 +133,26 @@
         showButton(false);
       } else {
         showButton(true);
+        if (wasOpen) {
+          hiddenLinks.classList.remove("hidden");
+          button.classList.add("close");
+        }
       }
 
       button.setAttribute("count", String(hiddenLinks.children.length));
       updateLayoutOffsets();
     }
 
-    button.addEventListener("click", function (e) {
+    // main.min.js (greedy navigation) también escucha este botón: se captura el clic
+    // en el contenedor y se detiene su propagación para que el menú no se abra y
+    // se cierre a la vez.
+    nav.addEventListener("click", function (e) {
+      if (e.target.closest("button") !== button) return;
       e.preventDefault();
+      e.stopPropagation();
       hiddenLinks.classList.toggle("hidden");
       button.classList.toggle("close");
-    });
+    }, true);
 
     document.addEventListener("click", function (e) {
       if (!nav.contains(e.target)) {
