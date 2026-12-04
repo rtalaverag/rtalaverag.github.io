@@ -23,6 +23,6 @@ redirect_from:
 
 {% include cv-lists.html section="teaching" %}
 
-## Ponencias y cursos
+## Contribuciones
 
 {% include cv-lists.html section="talks" %}

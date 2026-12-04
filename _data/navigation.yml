@@ -8,7 +8,7 @@ main:
     url: /publications/
   - title: "Docencia"
     url: /teaching/
-  - title: "Ponencias y cursos"
+  - title: "Contribuciones"
     url: /talks/
   - title: "CV"
     url: /cv/
@@ -22,7 +22,7 @@ main_en:
     url: /en/publications/
   - title: "Teaching"
     url: /en/teaching/
-  - title: "Talks and Courses"
+  - title: "Contributions"
     url: /en/talks/
   - title: "CV"
     url: /en/cv/

@@ -22,6 +22,6 @@ locale: en-US
 
 {% include cv-lists.html section="teaching" %}
 
-## Talks and courses
+## Contributions
 
 {% include cv-lists.html section="talks" %}

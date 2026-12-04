@@ -19,7 +19,7 @@
 <div class="home-stats">
   <a href="{{ pubs_url }}"><b>{{ site.publications.size }}</b>{% if en %}publications{% else %}publicaciones{% endif %}</a>
   <a href="{% if en %}/en/projects/{% else %}/projects/{% endif %}"><b>{{ projects.size }}</b>{% if en %}projects and contracts{% else %}proyectos y contratos{% endif %}</a>
-  <a href="{{ talks_url }}"><b>{{ site.talks.size }}</b>{% if en %}talks and courses{% else %}ponencias y cursos{% endif %}</a>
+  <a href="{{ talks_url }}"><b>{{ site.talks.size }}</b>{% if en %}contributions{% else %}contribuciones{% endif %}</a>
 </div>
 
 ## {% if en %}Research lines{% else %}Líneas de investigación{% endif %}
@@ -53,7 +53,7 @@
 </ul>
 <p><a href="{{ pubs_url }}">{% if en %}All publications →{% else %}Todas las publicaciones →{% endif %}</a></p>
 
-## {% if en %}Latest talks{% else %}Últimas ponencias{% endif %}
+## {% if en %}Latest contributions{% else %}Últimas contribuciones{% endif %}
 
 <ul class="home-list">
 {% assign recent_talks = site.talks | sort: "date" | reverse %}
@@ -61,7 +61,7 @@
   <li>{{ t.title }}<br><small>{{ t.venue }}{% if t.location %} · {{ t.location }}{% endif %}, {{ t.date | date: "%Y" }}</small></li>
 {% endfor %}
 </ul>
-<p><a href="{{ talks_url }}">{% if en %}All talks and courses →{% else %}Todas las ponencias y cursos →{% endif %}</a></p>
+<p><a href="{{ talks_url }}">{% if en %}All contributions →{% else %}Todas las contribuciones →{% endif %}</a></p>
 
 ## {% if en %}Contact and profiles{% else %}Contacto y perfiles{% endif %}
 
