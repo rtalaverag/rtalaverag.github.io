@@ -9,7 +9,7 @@
 <ul>
 {% assign items = site.teaching | sort: "date" | reverse %}
 {% for c in items %}
-  <li><strong><a href="{{ c.url }}">{{ c.title }}</a></strong><br>
+  <li><strong><a href="{{ c.degree_url | default: c.url }}">{{ c.title }}</a></strong><br>
   <small>{{ c.venue }}</small>
   <div class="compact-subjects">{{ c.content | markdownify }}</div></li>
 {% endfor %}

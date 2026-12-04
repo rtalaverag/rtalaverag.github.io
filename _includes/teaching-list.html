@@ -7,7 +7,7 @@
 <h2>{% case type %}{% when "Grado" %}{% if es %}Grado{% else %}Undergraduate{% endif %}{% when "Posgrado" %}{% if es %}Posgrado{% else %}Postgraduate{% endif %}{% else %}{% if es %}Cursos{% else %}Courses{% endif %}{% endcase %}</h2>
 <ul>
 {% for c in items %}
-  <li><strong><a href="{{ c.url }}">{{ c.title }}</a></strong><br>
+  <li><strong><a href="{{ c.degree_url | default: c.url }}">{{ c.title }}</a></strong><br>
   <small>{{ c.venue }}</small>
   <div class="compact-subjects">{{ c.content | markdownify }}</div></li>
 {% endfor %}
