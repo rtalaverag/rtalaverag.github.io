@@ -19,6 +19,7 @@
 {% assign items = site.talks | sort: "date" | reverse %}
 {% for t in items %}
   <li><strong><a href="{{ t.url }}">{{ t.title }}</a></strong><br>
+  {% if t.authors %}<small>{{ t.authors }}</small><br>{% endif %}
   <small>{{ t.date | date: "%Y" }} · <i>{{ t.venue }}</i>{% if t.location %} · {{ t.location }}{% endif %}</small></li>
 {% endfor %}
 </ul>

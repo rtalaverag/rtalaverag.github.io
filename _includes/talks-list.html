@@ -8,7 +8,8 @@
 <section class="filter-group"><h2>{{ year }}</h2>
 <ul>{% endif %}
   <li data-lines="{{ t.lines | join: ' ' }}"><strong><a href="{{ t.url }}">{{ t.title }}</a></strong><br>
-  <small>{% case t.type %}{% when "Seminario" %}{% if es %}Seminario{% else %}Seminar{% endif %}{% when "Cursos", "Tutorial" %}{% if es %}Curso{% else %}Course{% endif %}{% else %}{% if es %}Conferencia{% else %}Conference{% endif %}{% endcase %} · <i>{{ t.venue }}</i>{% if t.location %} · {{ t.location }}{% endif %}</small><br>
+  {% if t.authors %}<small>{{ t.authors }}</small><br>{% endif %}
+  <small>{% case t.type %}{% when "Seminario" %}{% if es %}Seminario{% else %}Seminar{% endif %}{% when "Taller" %}{% if es %}Taller{% else %}Workshop{% endif %}{% when "Cursos", "Tutorial" %}{% if es %}Curso{% else %}Course{% endif %}{% else %}{% if es %}Conferencia{% else %}Conference{% endif %}{% endcase %} · <i>{{ t.venue }}</i>{% if t.location %} · {{ t.location }}{% endif %}</small><br>
   {% include line-tags.html lines=t.lines %}</li>
 {% endfor %}
 {% unless year == "" %}</ul></section>{% endunless %}
