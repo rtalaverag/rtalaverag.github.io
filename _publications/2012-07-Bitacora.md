@@ -11,3 +11,7 @@ citation: 'Talavera García, R., & Valenzuela Montes, L. M. (2012). La accesibil
 lines: ["transit", "active"]
 authors: ["R. Talavera-García", "L. M. Valenzuela-Montes"]
 ---
+
+**Resumen**
+
+La accesibilidad peatonal es un factor clave cuyo análisis debe ser considerado en profundidad para lograr el éxito en la integración de cualquier modo de transporte público. En este contexto, es necesario enriquecer los criterios de localización para optimizar la ubicación de las paradas de los sistemas de transporte público y mejorar la calidad de sus prestaciones intermodales, ambientales y sociales. Desde esta perspectiva temática, se propone el análisis de la configuración espacial ya que permite mejorar la capacidad de atracción y la accesibilidad peatonal de las paradas. La presente investigación tiene como objeto de estudio un sistema de transporte público emergente en un contexto metropolitano (el metro ligero en el Área Metropolitana de Granada, España). Los resultados obtenidos muestran que la ubicación de las paradas propuesta por el proyecto pueden ser optimizadas con la evaluación de la configuración espacial tal y como pretende ser puesto de relieve en el presente trabajo.
