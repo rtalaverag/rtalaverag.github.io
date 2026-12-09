@@ -84,9 +84,10 @@ html[data-theme="dark"] .btn:not(.btn--inverse) { color: #0f1614 !important;
 .ficha .page__content p { font-size: .85em; line-height: 1.6; }
 .ficha .page__content p strong:only-child { display: block; margin-top: 1.4em; font-size: .75em; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
 .ficha .page__content p[style*="smaller"] { margin-top: 1.6em; padding-left: 1em; border-left: 3px solid var(--global-border-color); font-size: .8em; line-height: 1.5; }
-.ficha .ficha-tools { margin-top: .9em; font-size: .75em; }
+.ficha .page__content .ficha-tools { margin-top: .9em; font-size: .72em; }
 .oa-tag { font-size: .85em; padding: 0 .5em; border: 1px solid var(--global-border-color); border-radius: 2em; }
 .ficha .ficha-plain { font-size: .95em; }
-.ficha .pagination { display: flex; justify-content: space-between; gap: 1em; margin-top: 2em; padding-top: .8em; border-top: 1px solid var(--global-border-color); font-size: .8em; }
+.ficha .pagination { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: .3em 1.6em; margin-top: 1.6em; padding-top: 0; border-top: 0; font-size: .75em; }
+.ficha .pagination span { display: none; }
 .ficha .pagination .pagination--pager { float: none; width: auto; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; font-weight: normal; color: var(--global-link-color); }
 .ficha .pagination .pagination--pager:hover { background: none; text-decoration: underline; }
