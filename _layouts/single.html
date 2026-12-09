@@ -17,7 +17,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="page{% if page.collection %} ficha{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
@@ -48,30 +48,32 @@ layout: default
         {{ content }}
 
         {% if page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}
-          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {{ page.citation }}<br /><a href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a> | <a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {% include hl-name.html text=page.citation %}<br /><a class="ficha-link" href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a> | <a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% elsif page.citation and page.paperurl and page.slidesurl %}
-          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {{ page.citation }}<br /><a href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a> | <a href="{{ page.slidesurl }}">Download Slides</a></p>
+          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {% include hl-name.html text=page.citation %}<br /><a class="ficha-link" href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a> | <a href="{{ page.slidesurl }}">Download Slides</a></p>
         {% elsif page.citation and page.paperurl and page.bibtexurl %}
-          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {{ page.citation }}<br /><a href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {% include hl-name.html text=page.citation %}<br /><a class="ficha-link" href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% elsif page.citation and page.paperurl %}
-          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {{ page.citation }}<br /><a href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a></p>
+          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {% include hl-name.html text=page.citation %}<br /><a class="ficha-link" href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a></p>
         {% elsif page.citation and page.slidesurl and page.bibtexurl %}
-          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {{ page.citation }}<br /><a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {% include hl-name.html text=page.citation %}<br /><a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% elsif page.citation and page.slidesurl %}
-          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {{ page.citation }}<br /><a href="{{ page.slidesurl }}">Download Slides</a></p>
+          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {% include hl-name.html text=page.citation %}<br /><a href="{{ page.slidesurl }}">Download Slides</a></p>
         {% elsif page.slidesurl and page.bibtexurl %}
           <p style="font-size: smaller"><a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% elsif page.paperurl and page.bibtexurl %}
-          <p style="font-size: smaller"><a href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller"><a class="ficha-link" href="{{ page.paperurl }}">{% if page.locale contains "es" %}Ver artículo{% else %}Download Paper{% endif %}</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% elsif page.citation and page.bibtexurl %}
-          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {{ page.citation }}<br /><a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {% include hl-name.html text=page.citation %}<br /><a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% elsif page.citation %}
-          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {{ page.citation }}</p>
+          <p style="font-size: smaller">{% if page.locale contains "es" %}Cita recomendada:{% else %}Recommended citation:{% endif %} {% include hl-name.html text=page.citation %}</p>
         {% elsif page.slidesurl %}
           <p style="font-size: smaller"><a href="{{ page.slidesurl }}">Download Slides</a></p>
         {% elsif page.bibtexurl %}
           <p style="font-size: smaller"><a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% endif %}
+
+        {% include pub-tools.html %}
 
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[page.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>

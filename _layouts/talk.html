@@ -17,7 +17,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="page{% if page.collection %} ficha{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
@@ -35,7 +35,7 @@ layout: default
         {% elsif page.date %}
           <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i>{% if page.locale contains "es" %}Fecha:{% else %}Date:{% endif %}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.locale contains "es" %}{{ page.date | date: "%d/%m/%Y" }}{% else %}{{ page.date | date: "%B %d, %Y" }}{% endif %}</time></p>
         {% endif %}
-        {% if page.authors %}<p>{{ page.authors }}</p>{% endif %}
+        {% if page.authors %}<p>{% include hl-name.html text=page.authors %}</p>{% endif %}
         {% if page.talk_type %}<p>{{page.talk_type}} at {{ page.venue }},  {{page.location}} {% endif %}
 
         </header>

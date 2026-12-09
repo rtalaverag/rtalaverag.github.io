@@ -1,0 +1,1 @@
+{%- assign t = include.text | replace: "Talavera-García, R.", "<b>Talavera-García, R.</b>" | replace: "Talavera-Garcia, R.", "<b>Talavera-Garcia, R.</b>" | replace: "Talavera García, R.", "<b>Talavera García, R.</b>" | replace: "Talavera-García, Rubén", "<b>Talavera-García, Rubén</b>" | replace: "TALAVERA-GARCÍA, R.", "<b>TALAVERA-GARCÍA, R.</b>" -%}{{ t }}

@@ -1,0 +1,27 @@
+{%- if page.collection == "publications" -%}
+{%- assign es = false -%}{%- if page.locale contains "es" -%}{%- assign es = true -%}{%- endif -%}
+{%- assign doi = "" -%}{%- if page.paperurl contains "doi.org/" -%}{%- assign doi = page.paperurl | split: "doi.org/" | last -%}{%- endif -%}
+{%- capture bib_authors -%}{%- for a in page.authors -%}{%- assign sur = "" -%}{%- assign ini = "" -%}{%- assign tk = a | split: " " -%}{%- for tkn in tk -%}{%- if tkn contains "." -%}{%- assign ini = ini | append: " " | append: tkn -%}{%- else -%}{%- assign sur = sur | append: " " | append: tkn -%}{%- endif -%}{%- endfor -%}{{ sur | strip }}, {{ ini | strip }}{%- unless forloop.last %} and {% endunless -%}{%- endfor -%}{%- endcapture -%}
+{%- assign first = page.authors[0] | split: " " | last | downcase | replace: "á","a" | replace: "é","e" | replace: "í","i" | replace: "ó","o" | replace: "ú","u" | replace: "ñ","n" | replace: "ü","u" | replace: "ç","c" | replace: "-","" -%}
+{%- assign lb = "{" -%}{%- assign rb = "}" -%}
+{%- capture bib -%}@{% if page.category == "books" %}incollection{% else %}article{% endif %}{{ lb }}{{ first }}{{ page.date | date: "%Y" }},
+  author    = {{ lb }}{{ bib_authors }}{{ rb }},
+  title     = {{ lb }}{{ lb }}{{ page.title }}{{ rb }}{{ rb }},
+  {% if page.category == "books" %}booktitle = {{ lb }}{{ page.venue }}{{ rb }}{% else %}journal   = {{ lb }}{{ page.venue }}{{ rb }}{% endif %},
+  year      = {{ lb }}{{ page.date | date: "%Y" }}{{ rb }}{% if doi != "" %},
+  doi       = {{ lb }}{{ doi }}{{ rb }}{% endif %}{% if page.paperurl %},
+  url       = {{ lb }}{{ page.paperurl }}{{ rb }}{% endif %}
+{{ rb }}{%- endcapture -%}
+<div class="ficha-tools">
+  {%- if doi != "" %}<span>DOI: <a href="https://doi.org/{{ doi }}">{{ doi }}</a></span>{% endif %}
+  {%- if page.open and page.paperurl %}<a class="ficha-link" href="{{ page.paperurl }}">{% if es %}Acceso abierto · Revista{% else %}Open access · Journal{% endif %}</a>{% endif %}
+  {%- if page.oa_url %}<a class="ficha-link" href="{{ page.oa_url }}">{% if es %}Acceso abierto{% else %}Open access{% endif %} · {{ page.oa_repo }}</a>{% endif %}
+  <span class="ficha-actions">
+    <button type="button" class="ficha-btn" data-copy="#ficha-cita" data-done="{% if es %}¡Copiada!{% else %}Copied!{% endif %}">{% if es %}Copiar cita{% else %}Copy citation{% endif %}</button>
+    <button type="button" class="ficha-btn" data-copy="#ficha-bibtex" data-done="{% if es %}¡Copiado!{% else %}Copied!{% endif %}">BibTeX</button>
+    <button type="button" class="ficha-btn" data-download="#ficha-bibtex" data-name="{{ page.permalink | split: '/' | last }}.bib">.bib</button>
+  </span>
+  <span id="ficha-cita" hidden>{{ page.citation | strip_html | escape }}</span>
+  <pre id="ficha-bibtex" hidden>{{ bib | escape }}</pre>
+</div>
+{%- endif -%}

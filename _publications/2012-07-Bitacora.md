@@ -7,6 +7,9 @@ excerpt:
 date: 2012-07-01
 venue: 'Bitácora urbano territorial'
 paperurl: 'https://revistas.unal.edu.co/index.php/bitacora/article/view/28532'
+open: true
+oa_url: 'https://repositorio.unal.edu.co/handle/unal/39751'
+oa_repo: 'Repositorio UNAL'
 citation: 'Talavera García, R., & Valenzuela Montes, L. M. (2012). La accesibilidad peatonal en la integración espacial de las paradas de transporte público. <i>Bitácora Urbano Territorial</i>, 21(2). Recuperado a partir de '
 lines: ["transit", "active"]
 authors: ["R. Talavera-García", "L. M. Valenzuela-Montes"]

@@ -77,3 +77,23 @@
 // (!important porque el tema base fija color: #fff !important; .btn--inverse queda fuera)
 html[data-theme="dark"] .btn:not(.btn--inverse) { color: #0f1614 !important;
   &:hover { background-color: var(--global-link-color); } }
+
+// Fichas (publicaciones, docencia, contribuciones): título, texto y navegación más discretos
+.ficha .page__title { font-size: 1.3rem; line-height: 1.3; margin-bottom: .6em; }
+.ficha .page__content { max-width: 42em; }
+.ficha .page__content p { font-size: .85em; line-height: 1.6; }
+.ficha .page__content p strong:only-child { display: block; margin-top: 1.4em; font-size: .75em; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+.ficha .page__content p[style*="smaller"] { margin-top: 1.6em; padding-left: 1em; border-left: 3px solid var(--global-border-color); font-size: .8em; line-height: 1.5; }
+.ficha .ficha-link { display: inline-block; margin-top: .7em; padding: .25em .9em; border: 1px solid var(--global-link-color); border-radius: 2em; font-size: .95em; text-decoration: none; }
+.ficha .ficha-link:hover { background: var(--global-link-color); color: var(--global-bg-color); }
+.ficha .pagination { display: flex; justify-content: space-between; gap: 1em; margin-top: 2em; padding-top: 1em; }
+.ficha .pagination .pagination--pager { float: none; flex: 0 0 auto; width: auto; margin: 0; padding: .3em 1em; border: 1px solid var(--global-border-color); border-radius: 2em; font-size: .8em; }
+.ficha .pagination .pagination--pager:first-child::before { content: "← "; }
+.ficha .pagination .pagination--pager:last-child::after { content: " →"; }
+.ficha .pagination .pagination--pager:last-child { margin-left: auto; }
+.ficha-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6em 1em; margin-top: 1.2em; font-size: .8em; }
+.ficha-tools .ficha-link { margin-top: 0; }
+.ficha-tools .ficha-actions { display: inline-flex; gap: .4em; margin-left: auto; }
+.ficha-btn { padding: .2em .8em; font: inherit; font-size: .95em; color: inherit; background: transparent; border: 1px solid var(--global-border-color); border-radius: 2em; cursor: pointer; }
+.ficha-btn:hover, .ficha-btn:focus-visible { border-color: var(--global-link-color); color: var(--global-link-color); }
+.oa-tag { font-size: .85em; padding: 0 .5em; border: 1px solid var(--global-border-color); border-radius: 2em; }
